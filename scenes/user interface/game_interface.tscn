@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dlwjfq1mlji74"]
+
+[ext_resource type="Script" uid="uid://cpki7nmnpghjr" path="res://scripts/game_interface.gd" id="1_i8yke"]
+
+[sub_resource type="Theme" id="Theme_i8yke"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i8yke"]
+bg_color = Color(0.18431373, 0.18431373, 0.18431373, 0.72156864)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3i1vr"]
+bg_color = Color(1, 1, 1, 0.69411767)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="LabelSettings" id="LabelSettings_i8yke"]
+font_size = 45
+
+[node name="Game Interface" type="Control" unique_id=1319014309 node_paths=PackedStringArray("mic_bar")]
+z_index = 10
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -42.0
+offset_top = 24.0
+offset_right = -42.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i8yke")
+mic_bar = NodePath("ProgressBar")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=144203742]
+layout_mode = 0
+offset_left = 622.0
+offset_top = 940.0
+offset_right = 1282.9629
+offset_bottom = 1002.0
+theme = SubResource("Theme_i8yke")
+theme_override_styles/background = SubResource("StyleBoxFlat_i8yke")
+theme_override_styles/fill = SubResource("StyleBoxFlat_3i1vr")
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="Label" type="Label" parent="." unique_id=818278381]
+layout_mode = 0
+offset_left = 622.0
+offset_top = 879.0
+offset_right = 788.0
+offset_bottom = 942.0
+text = "Volume"
+label_settings = SubResource("LabelSettings_i8yke")

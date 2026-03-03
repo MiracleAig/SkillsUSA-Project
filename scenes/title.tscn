@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://cy3hmho21fa68"]
+
+[ext_resource type="Script" uid="uid://cciaqvat8gfax" path="res://scripts/title.gd" id="1_cl5v0"]
+[ext_resource type="Texture2D" uid="uid://bpggchenkdepv" path="res://assets/screen v2/done-1.png.png" id="1_ukkme"]
+[ext_resource type="Texture2D" uid="uid://cxjgpubkdae83" path="res://assets/screen v2/done-2.png.png" id="2_cl5v0"]
+[ext_resource type="Texture2D" uid="uid://vckm5co5um4h" path="res://assets/screen v2/done-3.png.png" id="3_8joit"]
+[ext_resource type="Texture2D" uid="uid://caw3el6o31jys" path="res://assets/screen v2/done-4.png.png" id="4_c2iau"]
+[ext_resource type="Texture2D" uid="uid://dnxddxg78b2yt" path="res://assets/screen v2/done-5.png.png" id="5_nstin"]
+[ext_resource type="Texture2D" uid="uid://cp31mj5d0c37l" path="res://assets/screen v2/done-6.png.png" id="6_m6auj"]
+[ext_resource type="Texture2D" uid="uid://dhcvsyn86p4ra" path="res://assets/screen v2/done-7.png.png" id="7_4l1ud"]
+[ext_resource type="Texture2D" uid="uid://xd3e7yolc6tt" path="res://assets/screen v2/done-8.png.png" id="8_2p1hy"]
+[ext_resource type="Texture2D" uid="uid://dpdaw4bk0yyl5" path="res://assets/screen v2/done-9.png.png" id="9_xvydc"]
+[ext_resource type="Texture2D" uid="uid://dqx3a76hlv42i" path="res://assets/screen v2/done-10.png.png" id="10_3csos"]
+[ext_resource type="Texture2D" uid="uid://dj7i4kstwjhlj" path="res://assets/screen v2/done-11.png.png" id="11_5n3y1"]
+[ext_resource type="Texture2D" uid="uid://bday5ithsfwlp" path="res://assets/screen v2/done-12.png.png" id="12_udwf2"]
+[ext_resource type="Texture2D" uid="uid://ul7wmxsjjd3q" path="res://assets/screen v2/done-13.png.png" id="13_7fa8w"]
+[ext_resource type="Texture2D" uid="uid://b8ofxs06wonrv" path="res://assets/screen v2/done-14.png.png" id="14_k2urm"]
+[ext_resource type="Texture2D" uid="uid://dlwsamngqoc3q" path="res://assets/screen v2/done-15.png.png" id="15_wvmws"]
+[ext_resource type="Texture2D" uid="uid://dyfw2jnx25l2j" path="res://assets/screen v2/done-16.png.png" id="16_luxof"]
+[ext_resource type="Texture2D" uid="uid://b7tu2fd6j6a1" path="res://assets/screen v2/done-17.png.png" id="17_swhmf"]
+[ext_resource type="Texture2D" uid="uid://dwee3lyyh1nd1" path="res://assets/screen v2/done-18.png.png" id="18_my6ul"]
+[ext_resource type="Texture2D" uid="uid://xdvqkmhe18b1" path="res://assets/screen v2/done-19.png.png" id="19_ibnss"]
+[ext_resource type="Texture2D" uid="uid://cvrk4ai5mtfdy" path="res://assets/screen v2/done-20.png.png" id="20_yusrb"]
+[ext_resource type="Texture2D" uid="uid://den1qc6h5wypv" path="res://assets/screen v2/done-21.png.png" id="21_845fb"]
+[ext_resource type="Texture2D" uid="uid://js0gxxfr1uqe" path="res://assets/screen v2/done-22.png.png" id="22_erswj"]
+[ext_resource type="Texture2D" uid="uid://c0wcq5om76rv6" path="res://assets/screen v2/done-23.png.png" id="23_tjkfq"]
+[ext_resource type="Texture2D" uid="uid://cuyc1h6g070pg" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-1.png.png" id="25_2p1hy"]
+[ext_resource type="Texture2D" uid="uid://bugro487onvjd" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-2.png.png" id="26_xvydc"]
+[ext_resource type="Texture2D" uid="uid://cxeaabg37x7f6" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-3.png.png" id="27_3csos"]
+[ext_resource type="Texture2D" uid="uid://tyc1m4i6tx5w" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-4.png.png" id="28_5n3y1"]
+[ext_resource type="Texture2D" uid="uid://cvdkmq1mkseuy" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-5.png.png" id="29_udwf2"]
+[ext_resource type="Texture2D" uid="uid://bwhjftnqrt3i3" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-6.png.png" id="30_7fa8w"]
+[ext_resource type="FontFile" uid="uid://b5sxyxuayut1v" path="res://assets/Astron Boy Italic.otf" id="31_xvydc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gntwv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ukkme")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_cl5v0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8joit")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_c2iau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_nstin")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_m6auj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4l1ud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2p1hy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xvydc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3csos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_5n3y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_udwf2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7fa8w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_k2urm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_wvmws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_luxof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_swhmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_my6ul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ibnss")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_yusrb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_845fb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_erswj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tjkfq")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_2p1hy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_xvydc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_3csos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_5n3y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_udwf2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_7fa8w")
+}],
+"loop": true,
+"name": &"title screen",
+"speed": 2.0
+}]
+
+[node name="title" type="Node2D" unique_id=1635973468]
+script = ExtResource("1_cl5v0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=188640578]
+position = Vector2(1015.00006, 587)
+scale = Vector2(1.6, 1.534)
+sprite_frames = SubResource("SpriteFrames_gntwv")
+animation = &"title screen"
+autoplay = "title screen"
+
+[node name="Label" type="Label" parent="." unique_id=1663205064]
+offset_left = 727.0
+offset_top = 1101.0
+offset_right = 1474.0
+offset_bottom = 1233.0
+theme_override_fonts/font = ExtResource("31_xvydc")
+theme_override_font_sizes/font_size = 72
+text = "Press any key to start"

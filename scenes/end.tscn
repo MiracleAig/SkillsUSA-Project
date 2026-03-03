@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c4fk7jdfm2kyd"]
+
+[ext_resource type="Script" uid="uid://d1ybfw6wgicp0" path="res://scripts/end_goal.gd" id="1_3d26k"]
+[ext_resource type="Texture2D" uid="uid://42joeu7kjdh8" path="res://assets/Swords/2px/10b.png" id="1_mwn6m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3d26k"]
+size = Vector2(14, 26)
+
+[node name="End" type="Area2D" unique_id=1294554178]
+script = ExtResource("1_3d26k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=272913065]
+scale = Vector2(4, 4)
+texture = ExtResource("1_mwn6m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=555922472]
+scale = Vector2(4, 4)
+shape = SubResource("RectangleShape2D_3d26k")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
