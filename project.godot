@@ -11,14 +11,19 @@ config_version=5
 [application]
 
 config/name="Myriad Forest"
-run/main_scene="uid://c0kt51wahos8b"
+run/main_scene="uid://0an5twah3swu"
 config/features=PackedStringArray("4.6", "Mobile")
+boot_splash/use_filter=false
 config/icon="res://icon.svg"
 
 [audio]
 
 buses/default_bus_layout="uid://7jrr55iccey3"
 driver/enable_input=true
+
+[autoload]
+
+GameManager="*uid://31x3brwuif6d"
 
 [display]
 

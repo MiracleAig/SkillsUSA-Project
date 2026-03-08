@@ -4,6 +4,7 @@
 resource_name = "Capture"
 
 [resource]
+bus/0/volume_db = -0.32825565
 bus/1/name = &"MicRecord"
 bus/1/solo = false
 bus/1/mute = false

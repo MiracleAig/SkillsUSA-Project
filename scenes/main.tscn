@@ -661,7 +661,9 @@ spawn_marker = NodePath("../Spawn Point")
 
 [node name="Player Audio Input" type="AudioStreamPlayer2D" parent="." unique_id=851839155]
 stream = SubResource("AudioStreamMicrophone_tefeu")
+pitch_scale = 0.01
 autoplay = true
+attenuation = 1.2745627
 bus = &"MicRecord"
 
 [node name="Roof" type="StaticBody2D" parent="." unique_id=1012515399]

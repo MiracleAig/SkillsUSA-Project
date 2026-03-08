@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://0an5twah3swu"]
+
+[ext_resource type="Script" uid="uid://i7iy05fvy43g" path="res://scripts/start_screen.gd" id="1_6h2h5"]
+[ext_resource type="Texture2D" uid="uid://cuyc1h6g070pg" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-1.png.png" id="1_f6mxd"]
+[ext_resource type="FontFile" uid="uid://crbe4ac8i4vuf" path="res://resources/PixelifySans-VariableFont_wght.ttf" id="2_6msx3"]
+[ext_resource type="Texture2D" uid="uid://bugro487onvjd" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-2.png.png" id="3_nyxbl"]
+[ext_resource type="Texture2D" uid="uid://cxeaabg37x7f6" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-3.png.png" id="4_6h2h5"]
+[ext_resource type="Texture2D" uid="uid://tyc1m4i6tx5w" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-4.png.png" id="5_tld07"]
+[ext_resource type="Texture2D" uid="uid://cvdkmq1mkseuy" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-5.png.png" id="6_xx1bd"]
+[ext_resource type="Texture2D" uid="uid://bwhjftnqrt3i3" path="res://assets/titleScreen(itBlinksBtw)/title screen blink-6.png.png" id="7_bnjel"]
+[ext_resource type="Script" uid="uid://clvwbekuplodn" path="res://scripts/background_image.gd" id="8_o28mk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xq2ar"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_f6mxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_nyxbl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6h2h5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tld07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xx1bd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_bnjel")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_3ibnx"]
+font = ExtResource("2_6msx3")
+font_size = 64
+font_color = Color(1.047, 1.047, 1.047, 1)
+
+[sub_resource type="Animation" id="Animation_6h2h5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Title Text:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_nyxbl"]
+resource_name = "text_pulse"
+length = 3.0333333
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Title Text:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5333333, 3.0333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0.2627451), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6h2h5"]
+_data = {
+&"RESET": SubResource("Animation_6h2h5"),
+&"text_pulse": SubResource("Animation_nyxbl")
+}
+
+[node name="Start Screen" type="Control" unique_id=789063385]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6h2h5")
+metadata/_edit_use_anchors_ = true
+
+[node name="Background Image" type="AnimatedSprite2D" parent="." unique_id=655002042]
+position = Vector2(960, 540)
+sprite_frames = SubResource("SpriteFrames_xq2ar")
+autoplay = "default"
+frame = 4
+frame_progress = 0.42311585
+script = ExtResource("8_o28mk")
+
+[node name="Title Text" type="Label" parent="." unique_id=1832259107]
+layout_mode = 0
+offset_left = 605.0
+offset_top = 953.0
+offset_right = 1371.0
+offset_bottom = 1041.0
+theme_override_font_sizes/font_size = 64
+text = "Press Any Key To Start..."
+label_settings = SubResource("LabelSettings_3ibnx")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=780821729]
+libraries/ = SubResource("AnimationLibrary_6h2h5")
+autoplay = &"text_pulse"

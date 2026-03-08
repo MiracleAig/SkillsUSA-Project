@@ -1,4 +1,4 @@
 #!/bin/sh
-printf '\033c\033]0;%s\a' Myriad Forest (Copy)
+printf '\033c\033]0;%s\a' Myriad Forest
 base_path="$(dirname "$(realpath "$0")")"
 "$base_path/Myriad Forest.x86_64" "$@"

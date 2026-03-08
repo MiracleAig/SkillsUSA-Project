@@ -1,7 +1,6 @@
 extends CharacterBody2D
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D  # change $AnimatedSprite2D to your node's name if different
-@onready var label: Label = $"../Volume"
 
 @export var gravity: float = 600.0
 @export var fly_force: float = -1200.0   
@@ -16,6 +15,9 @@ var resetting := false
 func _ready():
 	spawn_position = spawn_marker.global_position
 	bus_idx = AudioServer.get_bus_index("MicRecord")
+	
+	if bus_idx != -1:
+		AudioServer.set_bus_send(bus_idx, "")
 
 func _physics_process(delta):
 	
